@@ -1,0 +1,16 @@
+# Environments
+env/
+venv/
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS
+.DS_Store
+
+# Temporary / test scripts
+test_models.py
+list_models.py
